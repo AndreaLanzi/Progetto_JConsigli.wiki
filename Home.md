@@ -1,1 +1,9 @@
-Welcome to the Progetto_JConsigli wiki!
+TITOLO: Consigli di classe
+
+DESCRIZIONE: 
+
+INDICE
+* [[TEMPISTICA]]``
+* RISORSE
+* 
+
