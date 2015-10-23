@@ -1,9 +1,9 @@
 TITOLO: Consigli di classe
 
-DESCRIZIONE: 
+DESCRIZIONE OBIETTIVO: 
 
 INDICE
-* [[TEMPISTICA]]``
-* RISORSE
-* 
+* [[TEMPISTICA]]
+* [[RISORSE]]
+* [[ATTIVITA]]
 
